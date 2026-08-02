@@ -1,0 +1,21 @@
+Feature,Importance
+BasePolicy_Liability,0.25641358
+Fault_Third Party,0.14873585
+AddressChange_Claim_2 to 3 years,0.058574297
+VehicleCategory_Utility,0.032082647
+DayOfWeekClaimed_Thursday,0.023193773
+PolicyType_Sedan - Collision,0.02181259
+Month_Jul,0.015221119
+DayOfWeekClaimed_Tuesday,0.015078515
+Make_Chevrolet,0.013768445
+Make_Honda,0.013312667
+MonthClaimed_Nov,0.012977925
+Month_Nov,0.0120953405
+NumberOfSuppliments_3 to 5,0.011638424
+DayOfWeek_Tuesday,0.01101966
+DayOfWeek_Saturday,0.010642851
+NumberOfSuppliments_more than 5,0.01048956
+Month_Dec,0.010328727
+Make_Mazda,0.010030459
+DayOfWeekClaimed_Wednesday,0.00959903
+DayOfWeekClaimed_Saturday,0.009251759
